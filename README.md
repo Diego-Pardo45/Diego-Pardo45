@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Diego-Pardo45/Diego-Pardo45/main/assets/banner.svg?v=2" width="565" alt="Desarrollador full stack · APIs tipadas de extremo a extremo · TDD, CI/CD y Google Cloud" />
 
-Estudiante de 5° año de Ingeniería Civil Informática en la Universidad del Bío-Bío y desarrollador full stack.
+Ingeniero Civil en Informática, desarrollador full stack y Cloud Engineer.
 
 <p align="center"><img src="https://raw.githubusercontent.com/Diego-Pardo45/Diego-Pardo45/main/assets/coder.svg?v=5" width="320" alt="Personaje pixel art programando con una taza de café" /></p>
 
